@@ -1,4 +1,4 @@
-[![Frank Ribeiro — Desenvolvedor Full Stack e Gerente de Projetos em São Paulo](./assets/frank-ribeiro-cover.svg)](https://portfolio-frank-ribeiro.pages.dev/)
+[![Frank Ribeiro — Desenvolvedor Full Stack e Gerente de Projetos em São Paulo](https://raw.githubusercontent.com/FrankRibe/FrankRibe/7e4844240e391adec6ff9f67a6cd991492b5fa7c/assets/frank-ribeiro-cover.svg)](https://portfolio-frank-ribeiro.pages.dev/)
 
 <p align="center">
   <a href="https://portfolio-frank-ribeiro.pages.dev/"><strong>Explorar portfólio ↗</strong></a>　·　
